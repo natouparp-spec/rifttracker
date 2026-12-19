@@ -1,0 +1,152 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RiftTracker : consulte tes statistiques League of Legends et VALORANT directement sur Discord.">
+  <title>RiftTracker — Track Your Game</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #090912;
+      color: #f5f3ff;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #25213b;
+    }
+
+    .logo { font-size: 25px; font-weight: bold; color: #a78bfa; }
+    nav a { color: #c4b5fd; text-decoration: none; margin-left: 22px; }
+
+    .hero {
+      text-align: center;
+      padding: 110px 20px;
+      background: radial-gradient(ellipse at top, #30205d 0%, #090912 65%);
+    }
+
+    .hero h1 { font-size: clamp(42px, 8vw, 75px); margin-bottom: 15px; }
+    .hero h1 span { color: #a78bfa; }
+    .hero p { color: #c4bddb; font-size: 19px; max-width: 650px; margin: 0 auto 30px; }
+
+    .button {
+      display: inline-block;
+      background: #8055e8;
+      color: white;
+      padding: 13px 27px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section { padding: 70px 8%; }
+    h2 { font-size: 32px; text-align: center; margin-bottom: 35px; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: #151322;
+      border: 1px solid #30284a;
+      border-radius: 14px;
+      padding: 28px;
+    }
+
+    .card h3 { color: #b69aff; margin-bottom: 12px; }
+    .card p { color: #c4bddb; }
+
+    .status { color: #a78bfa; font-weight: bold; margin-top: 15px; }
+
+    #about { text-align: center; color: #c4bddb; }
+    #about p { max-width: 700px; margin: auto; }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #25213b;
+      color: #9990b5;
+    }
+
+    footer a { color: #b69aff; margin: 0 10px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">⚡ RiftTracker</div>
+    <nav>
+      <a href="#features">Fonctionnalités</a>
+      <a href="#about">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>TRACK YOUR <span>GAME.</span></h1>
+      <p>
+        Tes performances League of Legends et VALORANT.
+        Tes statistiques, ta progression et ton évolution réunies au même endroit.
+      </p>
+      <a class="button" href="#features">Découvrir RiftTracker</a>
+    </div>
+
+    <section id="features">
+      <h2>Nos fonctionnalités</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>⚔️ League of Legends</h3>
+          <p>Consulte ton classement, tes LP, tes victoires, ton taux de victoire et tes maîtrises de champions via Discord.</p>
+          <div class="status">Disponible</div>
+        </article>
+
+        <article class="card">
+          <h3>🎯 VALORANT</h3>
+          <p>Nous préparons le suivi du rang compétitif, du KDA, des victoires et de tes agents favoris.</p>
+          <div class="status">En développement</div>
+        </article>
+
+        <article class="card">
+          <h3>📊 Progression</h3>
+          <p>Notre objectif : te permettre de suivre ton évolution et de mieux comprendre tes performances.</p>
+          <div class="status">En développement</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>À propos de RiftTracker</h2>
+      <p>
+        RiftTracker est un projet indépendant qui vise à rendre
+        les statistiques gaming simples à consulter directement sur Discord.
+        Le projet est actuellement en développement.
+      </p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>© 2026 RiftTracker — Projet indépendant.</p>
+    <p>
+      <a href="privacy.html">Confidentialité</a>
+      <a href="terms.html">Conditions d'utilisation</a>
+      <a href="mailto:CONTACT_EMAIL">Contact</a>
+    </p>
+    <p>RiftTracker n'est pas affilié à Riot Games.</p>
+  </footer>
+
+</body>
+</html>
