@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RiftTracker - Product Demo</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090914;color:#f5f3ff;font-family:Arial,sans-serif}
+header{padding:25px 8%;border-bottom:1px solid #29243d}
+.logo{font-size:25px;font-weight:900;color:#b58aff}
+main{max-width:950px;margin:55px auto;padding:0 20px}
+h1{font-size:42px;margin-bottom:10px}
+p{color:#aaa5bb;line-height:1.7}
+.tag{color:#bd91ff;text-transform:uppercase;letter-spacing:3px;font-size:12px}
+.card{background:#151323;border:1px solid #302747;border-radius:15px;padding:24px;margin:25px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stat{background:#211c32;padding:18px;border-radius:10px}
+.stat small{color:#aaa}
+.stat strong{display:block;font-size:25px;margin-top:8px}
+.rank{font-size:30px;color:#c39aff;font-weight:bold}
+.command{background:#080811;border-radius:9px;padding:16px;color:#c7a6ff;font-family:monospace}
+.agent{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #302747}
+.button{display:inline-block;background:#8b5cf6;color:white;text-decoration:none;padding:13px 20px;border-radius:8px;margin-top:12px}
+footer{text-align:center;padding:35px;color:#777}
+</style>
+</head>
+<body>
+<header><div class="logo">RIFTTRACKER</div></header>
+<main>
+<div class="tag">Product demonstration</div>
+<h1>Track your game.</h1>
+<p>RiftTracker is a Discord bot designed to help players follow their competitive progression in VALORANT and League of Legends.</p>
+
+<section class="card">
+<div class="tag">Example Discord profile · Fictional data</div>
+<h2>Player#EUW</h2>
+<div class="rank">Diamond 2</div>
+<p>Example competitive profile</p>
+<div class="grid">
+<div class="stat"><small>Rank Rating</small><strong>68 RR</strong></div>
+<div class="stat"><small>Win rate</small><strong>57%</strong></div>
+<div class="stat"><small>K/D ratio</small><strong>1.24</strong></div>
+<div class="stat"><small>Matches</small><strong>120</strong></div>
+</div>
+</section>
+
+<section class="card">
+<div class="tag">Agent statistics · Fictional data</div>
+<h2>Top agents</h2>
+<div class="agent"><span>Jett</span><strong>1.32 K/D</strong></div>
+<div class="agent"><span>Reyna</span><strong>1.21 K/D</strong></div>
+<div class="agent"><span>Omen</span><strong>1.08 K/D</strong></div>
+</section>
+
+<section class="card">
+<div class="tag">Discord integration</div>
+<h2>Simple slash commands</h2>
+<div class="command">/valoclass game_name: Player tag: EUW</div>
+<p>The bot responds directly in Discord with a clear and organized player statistics embed.</p>
+<div class="command">/lolclass game_name: Player tag: EUW</div>
+<p>League of Legends player information and ranked statistics are also supported.</p>
+</section>
+
+<section class="card">
+<div class="tag">Player data authorization</div>
+<h2>Riot account connection</h2>
+<p>For personal VALORANT statistics, players will be asked to authorize access through Riot Sign On (RSO), when approved and available for the application. RiftTracker will only display personal data according to Riot's authorization requirements.</p>
+</section>
+
+<section class="card">
+<h2>Our goal</h2>
+<p>RiftTracker aims to make personal gaming statistics easy to access through Discord, while helping players follow their progress and engage with their gaming community.</p>
+<a class="button" href="index.html">Back to RiftTracker</a>
+</section>
+</main>
+<footer>RiftTracker · Independent community project · Not affiliated with Riot Games.</footer>
+</body>
+</html>
